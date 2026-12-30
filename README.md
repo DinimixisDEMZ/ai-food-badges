@@ -4,10 +4,9 @@ Español | [English](README.en.md)
 
 Una forma honesta, breve y sin moralizar de decir **cómo se cocinó un proyecto**
 cuando hay herramientas de IA de por medio. No clasifica mejor ni peor: solo
-describe el reparto de trabajo, con comida.
+describe cuánta IA hubo en la receta, con comida.
 
-La idea separa dos ejes, porque «¿lo hizo una IA?» casi nunca es una pregunta
-de sí o no:
+La escala sigue un solo eje —quién cocinó— y se lee de un vistazo:
 
 - **Quién decide**: diseño, criterio, alcance, revisión y aprobación.
 - **Quién escribe**: implementación, sintaxis, pruebas y empaquetado.
@@ -16,21 +15,20 @@ de sí o no:
 
 | Badge | Icono | Quién decide | Quién escribe | Equivalente |
 | --- | --- | --- | --- | --- |
-| ![Integral](badges/integral.svg) | pan (`bread`) | Humano | Humano | `100% Human Code` |
-| ![Vegetariano](badges/vegetariano.svg) | zanahoria (`carrot`) | Humano | Humano + IA | `AIxHuman Mixed` |
-| ![Carnívoro](badges/carnivoro.svg) | parrilla (`barbecue`) | Humano (prompt) | IA | `AI-generated` |
-| ![Vegano Total](badges/vegano.svg) | fruta (propio) | Humano | Humano, sin frameworks | `Zero Dependency Code` |
+| ![Vegetariano](badges/vegetariano.svg) | zanahoria | Humano | Humano | `100% Human Code` |
+| ![Integral](badges/integral.svg) | pan | Humano | Humano + IA | `AIxHuman Mixed` |
+| ![Catering](badges/catering.svg) | parrilla | Humano (prompt) | IA | `AI-generated` |
 
-El vegetarianismo es el caso más común y el más interesante: la IA acompaña en
-la cocina, pero el humano elige la receta, prueba el plato y decide qué se
-sirve. El carnívoro no es un pecado ni un elogio: es solo una receta distinta.
+Puro, mezcla o servido por la IA: **vegetariano** no lleva nada de IA,
+**integral** es una mezcla de harinas (humano + IA) y **catering** te llega
+hecho desde fuera tras elegir el pedido. Ninguno es mejor ni peor.
 
 ## Cómo usarlo
 
 Pega el badge y una línea de créditos al principio del README de tu proyecto:
 
 ```markdown
-![Vegetariano](https://raw.githubusercontent.com/DinimixisDEMZ/ai-food-badges/main/badges/vegetariano.svg)
+![Integral](https://raw.githubusercontent.com/DinimixisDEMZ/ai-food-badges/main/badges/integral.svg)
 
 **AIxHuman Mixed** · decisión: humana · implementación: asistida
 Herramientas: DeepSeek 1214 Flash + Tencent Hy4.1 Flash · servido por un humano.
@@ -44,9 +42,9 @@ son planos, sin fuentes externas ni scripts. Las versiones en inglés están en
 
 ### 1. [opencode-usage](https://github.com/DinimixisDEMZ/opencode-usage)
 
-![Vegetariano](badges/vegetariano.svg)
+![Integral](badges/integral.svg)
 
-**AIxHuman Mixed** · decisión: humana · implementación: asistida  
+**AIxHuman Mixed** · decisión: humana · implementación: asistida
 Herramientas: DeepSeek 1214 Flash + Tencent Hy4.1 Flash · servido por un humano.
 
 Extensión de GNOME Shell para la cuota de OpenCode Go, publicada en
@@ -64,18 +62,16 @@ gracia es que cada quien cuente su receta.
 
 Todos salen de la paleta semántica de
 [libadwaita](https://gitlab.gnome.org/GNOME/libadwaita/-/blob/main/src/stylesheet/_colors.scss):
-`green_4` (`#2ec27e`, éxito) para integral, `yellow_5` (`#e5a50a`, aviso) para
-vegetariano, `red_3` (`#e01b24`, error) para carnívoro y `--accent-blue`
-(`#3584e4`) para vegano, sobre `dark_4` (`#241f31`) con texto `light_2`
-(`#f6f5f4`).
+`green_4` (`#2ec27e`, éxito) para vegetariano, `yellow_5` (`#e5a50a`, aviso)
+para integral, `red_3` (`#e01b24`, error) para catering, sobre `dark_4`
+(`#241f31`) con texto `light_2` (`#f6f5f4`).
 
 ## Iconos
 
-El pan, la zanahoria y la parrilla vienen del
+La zanahoria, el pan y la parrilla vienen del
 [GNOME Icon Development Kit](https://gitlab.gnome.org/Teams/Design/icon-development-kit)
-(`bread`, `carrot`, `barbecue`, CC0 1.0); la fruta del vegano se dibujó para
-este repo en el mismo estilo Grappa. Los trazos van incrustados en cada SVG
-para que los badges funcionen autocontenidos en GitHub.
+(`carrot`, `bread`, `barbecue`, CC0 1.0). Los trazos van incrustados en cada
+SVG para que los badges funcionen autocontenidos en GitHub.
 
 ## Licencia
 
