@@ -12,12 +12,12 @@ de sí o no:
 
 ## La carta
 
-| Badge | Comida | Quién decide | Quién escribe | Equivalente |
+| Badge | Icono | Quién decide | Quién escribe | Equivalente |
 | --- | --- | --- | --- | --- |
-| ![Integral](badges/integral.svg) | `100% Integral` | Humano | Humano | `100% Human Code` |
-| ![Vegetariano](badges/vegetariano.svg) | `Vegetariano` | Humano | Humano + IA | `AIxHuman Mixed` |
-| ![Carnívoro](badges/carnivoro.svg) | `Carnívoro` | Humano (prompt) | IA | `AI-generated` |
-| ![Vegano estricto](badges/vegano.svg) | `Vegano estricto` | Humano | Humano, sin frameworks | `Zero Dependency Code` |
+| ![Integral](badges/integral.svg) | pan (`bread`) | Humano | Humano | `100% Human Code` |
+| ![Vegetariano](badges/vegetariano.svg) | zanahoria (`carrot`) | Humano | Humano + IA | `AIxHuman Mixed` |
+| ![Carnívoro](badges/carnivoro.svg) | parrilla (`barbecue`) | Humano (prompt) | IA | `AI-generated` |
+| ![Vegano estricto](badges/vegano.svg) | fruta (propio) | Humano | Humano, sin frameworks | `Zero Dependency Code` |
 
 El vegetarianismo es el caso más común y el más interesante: la IA acompaña en
 la cocina, pero el humano elige la receta, prueba el plato y decide qué se
@@ -56,6 +56,14 @@ la IA quitó fricción de sintaxis, catálogos, CI y verificaciones.
 Abre un PR añadiendo una entrada con el badge, los dos ejes y (si quieres) los
 modelos o herramientas usadas. Sin formularios obligatorios ni juicios: la
 gracia es que cada quien cuente su receta.
+
+## Iconos
+
+El pan, la zanahoria y la parrilla vienen del
+[GNOME Icon Development Kit](https://gitlab.gnome.org/Teams/Design/icon-development-kit)
+(`bread`, `carrot`, `barbecue`, CC0 1.0); la fruta del vegano se dibujó para
+este repo en el mismo estilo Grappa. Los trazos van incrustados en cada SVG
+para que los badges funcionen autocontenidos en GitHub.
 
 ## Licencia
 
