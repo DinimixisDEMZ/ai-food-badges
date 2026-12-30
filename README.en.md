@@ -1,6 +1,6 @@
-[Español](README.md) | English
-
 # AI Food Badges
+
+[Español](README.md) | English
 
 An honest, short and non-judgmental way to say **how a project was cooked**
 when AI tools were involved. It does not rank better or worse: it simply
