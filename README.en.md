@@ -19,7 +19,7 @@ yes/no question:
 | ![Integral](badges/en/integral.svg) | bread | Human | Human | `100% Human Code` |
 | ![Vegetarian](badges/en/vegetarian.svg) | carrot | Human | Human + AI | `AIxHuman Mixed` |
 | ![Carnivore](badges/en/carnivore.svg) | grill | Human (prompt) | AI | `AI-generated` |
-| ![Vegan Total](badges/en/vegan.svg) | fruit (custom) | Human | Human, no frameworks | `Zero Dependency Code` |
+| ![Vegan Total](badges/en/vegan.svg) | fruit (custom) | Human | Human, no frameworks | `100% Human · No AI` |
 
 Vegetarian is the most common and most interesting case: AI helps in the
 kitchen, but the human picks the recipe, tastes the dish and decides what gets
