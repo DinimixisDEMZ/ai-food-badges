@@ -1,5 +1,7 @@
 # AI Food Badges
 
+Español | [English](README.en.md)
+
 Una forma honesta, breve y sin moralizar de decir **cómo se cocinó un proyecto**
 cuando hay herramientas de IA de por medio. No clasifica mejor ni peor: solo
 describe el reparto de trabajo, con comida.
@@ -35,7 +37,8 @@ Herramientas: DeepSeek 1214 Flash + Tencent Hy4.1 Flash · servido por un humano
 ```
 
 También puedes bajarlo a `badges/` y enlazarlo con una ruta relativa; los SVG
-son planos, sin fuentes externas ni scripts.
+son planos, sin fuentes externas ni scripts. Las versiones en inglés están en
+`badges/en/`.
 
 ## Entradas
 
