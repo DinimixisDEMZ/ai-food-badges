@@ -57,6 +57,15 @@ Abre un PR añadiendo una entrada con el badge, los dos ejes y (si quieres) los
 modelos o herramientas usadas. Sin formularios obligatorios ni juicios: la
 gracia es que cada quien cuente su receta.
 
+## Colores
+
+Todos salen de la paleta semántica de
+[libadwaita](https://gitlab.gnome.org/GNOME/libadwaita/-/blob/main/src/stylesheet/_colors.scss):
+`green_4` (`#2ec27e`, éxito) para integral, `yellow_5` (`#e5a50a`, aviso) para
+vegetariano, `red_3` (`#e01b24`, error) para carnívoro y `--accent-blue`
+(`#3584e4`) para vegano, sobre `dark_4` (`#241f31`) con texto `light_2`
+(`#f6f5f4`).
+
 ## Iconos
 
 El pan, la zanahoria y la parrilla vienen del
