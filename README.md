@@ -17,7 +17,7 @@ de sí o no:
 | ![Integral](badges/integral.svg) | pan (`bread`) | Humano | Humano | `100% Human Code` |
 | ![Vegetariano](badges/vegetariano.svg) | zanahoria (`carrot`) | Humano | Humano + IA | `AIxHuman Mixed` |
 | ![Carnívoro](badges/carnivoro.svg) | parrilla (`barbecue`) | Humano (prompt) | IA | `AI-generated` |
-| ![Vegano estricto](badges/vegano.svg) | fruta (propio) | Humano | Humano, sin frameworks | `Zero Dependency Code` |
+| ![Vegano Total](badges/vegano.svg) | fruta (propio) | Humano | Humano, sin frameworks | `Zero Dependency Code` |
 
 El vegetarianismo es el caso más común y el más interesante: la IA acompaña en
 la cocina, pero el humano elige la receta, prueba el plato y decide qué se
